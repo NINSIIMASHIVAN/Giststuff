@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="2" total="9" passed="7" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-01-29T07:04:31 EAT" name="Loan Department" finished-at="2026-01-29T07:04:31 EAT" duration-ms="146">
+    <groups>
+      <group name="Smoke">
+        <method signature="Day1.Demo1()[pri:0, instance:test.Day1@62379589]" name="Demo1" class="test.Day1"/>
+        <method signature="Day4.Demo6()[pri:0, instance:test.Day4@1f59a598]" name="Demo6" class="test.Day4"/>
+      </group> <!-- Smoke -->
+    </groups>
+    <test started-at="2026-01-29T07:04:31 EAT" name="Personal loan" finished-at="2026-01-29T07:04:31 EAT" duration-ms="55">
+      <class name="test.Day1">
+        <test-method signature="Demo()[pri:0, instance:test.Day1@62379589]" started-at="2026-01-29T07:04:31 EAT" name="Demo" finished-at="2026-01-29T07:04:31 EAT" duration-ms="6" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Demo -->
+        <test-method signature="Demo1()[pri:0, instance:test.Day1@62379589]" started-at="2026-01-29T07:04:31 EAT" name="Demo1" finished-at="2026-01-29T07:04:31 EAT" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Demo1 -->
+      </class> <!-- test.Day1 -->
+      <class name="test.Day2">
+        <test-method signature="Demo2()[pri:0, instance:test.Day2@75d4a5c2]" started-at="2026-01-29T07:04:31 EAT" name="Demo2" finished-at="2026-01-29T07:04:31 EAT" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Demo2 -->
+      </class> <!-- test.Day2 -->
+    </test> <!-- Personal loan -->
+    <test started-at="2026-01-29T07:04:31 EAT" name="Car loan" finished-at="2026-01-29T07:04:31 EAT" duration-ms="24">
+      <class name="test.Day3">
+        <test-method signature="Demo3()[pri:0, instance:test.Day3@13b6aecc]" started-at="2026-01-29T07:04:31 EAT" name="Demo3" finished-at="2026-01-29T07:04:31 EAT" duration-ms="3" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Demo3 -->
+      </class> <!-- test.Day3 -->
+      <class name="test.Day4">
+        <test-method is-config="true" signature="beforeSuite()[pri:0, instance:test.Day4@1f59a598]" started-at="2026-01-29T07:04:31 EAT" name="beforeSuite" finished-at="2026-01-29T07:04:31 EAT" duration-ms="10" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- beforeSuite -->
+        <test-method is-config="true" signature="beforeClass()[pri:0, instance:test.Day4@1f59a598]" started-at="2026-01-29T07:04:31 EAT" name="beforeClass" finished-at="2026-01-29T07:04:31 EAT" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- beforeClass -->
+        <test-method signature="Demo6()[pri:0, instance:test.Day4@1f59a598]" started-at="2026-01-29T07:04:31 EAT" name="Demo6" finished-at="2026-01-29T07:04:31 EAT" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Demo6 -->
+        <test-method signature="Demo7(java.lang.String)[pri:0, instance:test.Day4@1f59a598]" started-at="2026-01-29T07:04:31 EAT" name="Demo7" finished-at="2026-01-29T07:04:31 EAT" duration-ms="3" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[qaclickacademy.com]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Demo7 -->
+        <test-method signature="Demo8()[pri:0, instance:test.Day4@1f59a598]" started-at="2026-01-29T07:04:31 EAT" name="Demo8" finished-at="2026-01-29T07:04:31 EAT" duration-ms="2" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Demo8 -->
+        <test-method is-config="true" signature="afterClass()[pri:0, instance:test.Day4@1f59a598]" started-at="2026-01-29T07:04:31 EAT" name="afterClass" finished-at="2026-01-29T07:04:31 EAT" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- afterClass -->
+        <test-method is-config="true" signature="afterSuite()[pri:0, instance:test.Day4@1f59a598]" started-at="2026-01-29T07:04:31 EAT" name="afterSuite" finished-at="2026-01-29T07:04:31 EAT" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- afterSuite -->
+      </class> <!-- test.Day4 -->
+    </test> <!-- Car loan -->
+  </suite> <!-- Loan Department -->
+</testng-results>

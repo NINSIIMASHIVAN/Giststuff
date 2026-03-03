@@ -1,0 +1,25 @@
+package comOrangeHRMpages;
+
+import org.openqa.selenium.WebElement;
+import org.openqa.selenium.support.FindBy;
+
+import com.OrangeHRM.base.BaseClass;
+
+public class HomePage extends BaseClass {
+
+@FindBy(css=a[href='/web/index.php/admin/viewAdminModule'])
+WebElement adminMenu;
+
+
+
+
+
+
+
+
+
+
+	
+	
+	
+}

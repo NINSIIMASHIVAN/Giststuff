@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="2" passed="2" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-02-21T08:09:14 EAT" name="Default suite" finished-at="2026-02-21T08:10:26 EAT" duration-ms="72435">
+    <groups>
+    </groups>
+    <test started-at="2026-02-21T08:09:14 EAT" name="Default test" finished-at="2026-02-21T08:10:26 EAT" duration-ms="72435">
+      <class name="com.orange.HRM.test.minimizedLoginCodeTest">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.orange.HRM.test.minimizedLoginCodeTest@65fb9ffc]" started-at="2026-02-21T08:09:14 EAT" name="setUp" finished-at="2026-02-21T08:09:46 EAT" duration-ms="32499" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="verifyLogin()[pri:0, instance:com.orange.HRM.test.minimizedLoginCodeTest@65fb9ffc]" started-at="2026-02-21T08:09:46 EAT" name="verifyLogin" finished-at="2026-02-21T08:09:52 EAT" duration-ms="5880" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyLogin -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.orange.HRM.test.minimizedLoginCodeTest@65fb9ffc]" started-at="2026-02-21T08:09:52 EAT" name="tearDown" finished-at="2026-02-21T08:09:52 EAT" duration-ms="331" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.orange.HRM.test.minimizedLoginCodeTest@65fb9ffc]" started-at="2026-02-21T08:09:52 EAT" name="setUp" finished-at="2026-02-21T08:10:24 EAT" duration-ms="31301" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="verifyLogo()[pri:0, instance:com.orange.HRM.test.minimizedLoginCodeTest@65fb9ffc]" started-at="2026-02-21T08:10:24 EAT" name="verifyLogo" finished-at="2026-02-21T08:10:26 EAT" duration-ms="2060" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyLogo -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.orange.HRM.test.minimizedLoginCodeTest@65fb9ffc]" started-at="2026-02-21T08:10:26 EAT" name="tearDown" finished-at="2026-02-21T08:10:26 EAT" duration-ms="290" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- com.orange.HRM.test.minimizedLoginCodeTest -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>

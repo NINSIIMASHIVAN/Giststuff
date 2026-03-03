@@ -1,0 +1,33 @@
+package tests;
+
+import java.util.ArrayList;
+
+import org.testng.annotations.Test;
+
+public class JavaStreams {
+	//count the number of names starting with alphabet A in list
+	@Test
+	public void regular()
+	{
+		ArrayList<String> names=new ArrayList<String>();
+		names.add("Abhijet");
+		names.add("Don");
+		names.add("Alekhya");
+		names.add("Adam");
+		names.add("Ram");
+		int count=0;
+		for(int i=0;i<names.size();i++)
+		{
+			String actualName=names.get(i);
+			if(actualName.startsWith("A")) 
+			{
+				count++;
+			}
+		}
+		
+		System.out.println(count);
+		
+		
+	}
+
+}

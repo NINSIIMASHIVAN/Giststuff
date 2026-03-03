@@ -1,0 +1,28 @@
+package comOrangeHRMTestCases;
+
+import org.testng.Assert;
+import org.testng.annotations.Test;
+
+import com.OrangeHRM.base.BaseClass;
+
+import comOrangeHRMpages.LogInPage;
+
+public class LoginPageTest extends BaseClass{
+  
+	LogInPage logInPage;
+	
+	
+	@Test
+	public void VerifyLogo()
+	{
+		boolean flag=logInPage.validateLogo();
+		Assert.assertTrue(flag);
+	}
+		
+		@Test
+		public void loginTest()
+		{
+			logInPage.login();	
+			
+         }
+}

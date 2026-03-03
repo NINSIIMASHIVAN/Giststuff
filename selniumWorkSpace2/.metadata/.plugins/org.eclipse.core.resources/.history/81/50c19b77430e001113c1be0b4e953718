@@ -1,0 +1,45 @@
+/**
+ * 
+ */
+package com.orange.HRM.test;
+
+import org.openqa.selenium.WebDriver;
+import org.openqa.selenium.chrome.ChromeDriver;
+import org.testng.Assert;
+import org.testng.annotations.Test;
+
+import com.orange.HRM.Pages.LogInPage;
+
+/**
+ * 
+ */
+public class LogInPageTest {
+	
+
+@Test
+public void verifyLogo() 
+{
+	WebDriver driver=new ChromeDriver(); 
+	LogInPage logInPage=new LogInPage(driver);
+	driver.manage().window().maximize();
+	driver.get("https://opensource-demo.orangehrmlive.com/web/index.php/auth/login");
+	boolean flag=logInPage.validateLogo();
+	Assert.assertTrue(flag);
+
+}
+@Test
+public void verifyLogin() 
+{WebDriver driver=new ChromeDriver(); 
+LogInPage logInPage=new LogInPage(driver);
+driver.manage().window().maximize();
+driver.get("https://opensource-demo.orangehrmlive.com/web/index.php/auth/login");
+logInPage.login();	
+String expectedURLAfterLogIN="https://opensource-demo.orangehrmlive.com/web/index.php/dashboard/index";
+	String currURL=driver.getCurrentUrl();
+	Assert.assertEquals(currURL,expectedURLAfterLogIN);
+}
+
+
+
+
+}

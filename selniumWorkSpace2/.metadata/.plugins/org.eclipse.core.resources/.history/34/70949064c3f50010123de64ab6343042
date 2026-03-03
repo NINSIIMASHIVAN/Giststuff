@@ -1,0 +1,36 @@
+package tests;
+
+import java.util.Iterator;
+import java.util.Set;
+
+import org.openqa.selenium.WebDriver;
+import org.openqa.selenium.WindowType;
+import org.openqa.selenium.chrome.ChromeDriver;
+
+public class EvokingMultipleWindowsAndTabs {
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+		WebDriver driver=new ChromeDriver();
+		
+		
+		//Invoking multiple windows/Tabs from Selenium using one driver
+		//Scenario => Navigate to https://rahulshettyacademy.com/angularpractice/ 
+		//Fill the "name" field with the first course name available at https://rahulshettyacademy.com 
+	
+	driver.get("https://rahulshettyacademy.com/angularpractice/");
+	driver.switchTo().newWindow(WindowType.TAB);
+
+	Set<String> windows=driver.getWindowHandles();//[ParentId,childId]
+	Iterator<String> it=windows.iterator();
+	String parentId=it.next();
+	String childId=it.next();
+	
+	driver.switchTo().window(childId);
+	driver.get("https://rahulshettyacademy.com");
+	
+	
+	
+	}
+
+}

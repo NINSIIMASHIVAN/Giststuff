@@ -1,0 +1,33 @@
+package tests;
+
+import java.time.Duration;
+import java.util.List;
+
+import org.openqa.selenium.By;
+import org.openqa.selenium.WebDriver;
+import org.openqa.selenium.WebElement;
+import org.openqa.selenium.chrome.ChromeDriver;
+
+public class StandAloneTest {
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+WebDriver driver= new ChromeDriver();
+
+//applying implicit wait 
+driver.manage().timeouts().implicitlyWait(Duration.ofSeconds(10));
+
+//landing on the page 
+driver.get("https://rahulshettyacademy.com/client");
+
+//logging in 
+driver.findElement(By.id("userEmail")).sendKeys("anshika@gmail.com");
+driver.findElement(By.id("userPassword")).sendKeys("Iamking@000");
+driver.findElement(By.id("login")).click();
+
+//adding products to the cart
+List<WebElement> products=driver.findElements(By.cssSelector(".btn.w-10.rounded"));
+WebElement myProd=products.stream().filter(product->product.getText().equals("ZARA COAT")).findFirst().orElse(null);
+	}
+
+}

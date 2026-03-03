@@ -1,0 +1,23 @@
+package ecommerceAutomation.pageobjects;
+
+import org.openqa.selenium.By;
+import org.openqa.selenium.WebDriver;
+import org.openqa.selenium.WebElement;
+
+public class LandingPage1 {
+WebDriver driver;
+
+public LandingPage1()
+{
+	
+}
+//driver.findElement(By.id("userEmail")).sendKeys("rsaqauser@gmail.com");
+	//driver.findElement(By.id("userPassword")).sendKeys("Test@1234");
+	//driver.findElement(By.id("login")).click();
+
+WebElement userEmail=driver.findElement(By.id("userEmail"));
+
+
+
+
+}

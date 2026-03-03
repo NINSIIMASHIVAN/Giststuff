@@ -1,0 +1,16 @@
+package tests.pageobjects;
+
+import org.testng.annotations.Test;
+
+public class LandingPageTest {
+	LoginApplication.logInApplication;
+
+@Test
+public void loginTest() 
+{
+	
+}
+
+	
+	
+}
